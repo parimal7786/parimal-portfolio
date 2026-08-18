@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const headline = {
   name: "Parimal Chakole",
@@ -149,9 +150,13 @@ export default function Page() {
       <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-950/60 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-8">
           <a href="#home" className="flex items-center gap-3 text-sm font-medium tracking-[0.24em] text-slate-200 uppercase">
-            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-sky-300/30 bg-sky-400/10 text-sm text-sky-200">
-              PC
-            </span>
+           <Image
+  src="/profile.jpg"
+  alt="Parimal Chakole"
+  width={36}
+  height={36}
+  className="h-9 w-9 rounded-full border border-sky-300/30 object-cover"
+/>
             Parimal
           </a>
 
